@@ -1,0 +1,76 @@
+{
+  "app": {
+    "title": "Cursive English",
+    "subtitle": "Learn to read & write cursive handwriting"
+  },
+  "nav": {
+    "home": "Home",
+    "read": "Read",
+    "write": "Write"
+  },
+  "home": {
+    "choose_mode": "Choose a learning mode",
+    "read_title": "Read Cursive",
+    "read_desc": "Learn to recognize and decode cursive letters, words, and sentences",
+    "write_title": "Write Cursive",
+    "write_desc": "Learn to form cursive letters with animated stroke guides"
+  },
+  "read": {
+    "title": "Read Cursive",
+    "mode_flashcard": "Flashcards",
+    "mode_quiz": "Quiz",
+    "mode_match": "Match",
+    "level_letters": "Letters",
+    "level_words": "Words",
+    "level_sentences": "Sentences",
+    "level_letters_desc": "Individual letters A–Z",
+    "level_words_desc": "Common words & themed groups",
+    "level_sentences_desc": "Full phrases & pangrams",
+    "flashcard_tap": "Tap to reveal",
+    "flashcard_answer_letter": "This letter is",
+    "flashcard_answer_word": "This word is",
+    "flashcard_answer_sentence": "This sentence is",
+    "next": "Next",
+    "prev": "Previous",
+    "quiz_question_letter": "Which letter is this?",
+    "quiz_question_word": "Which word is this?",
+    "quiz_question_sentence": "What does this sentence say?",
+    "quiz_correct": "Correct!",
+    "quiz_wrong": "Not quite — it's",
+    "match_instruction_letters": "Match cursive letters to printed letters",
+    "match_instruction_words": "Match cursive words to printed words",
+    "match_success": "All matched!",
+    "score": "Score",
+    "restart": "Restart",
+    "category_common": "Common",
+    "category_animals": "Animals",
+    "category_colors": "Colors",
+    "category_numbers": "Numbers",
+    "category_nature": "Nature",
+    "category_family": "Family",
+    "category_food": "Food",
+    "category_pangrams": "Pangrams",
+    "category_phrases": "Phrases"
+  },
+  "write": {
+    "title": "Write Cursive",
+    "watch": "Watch",
+    "trace": "Trace",
+    "watch_desc": "Watch the stroke animation",
+    "trace_desc": "Now trace the letter",
+    "replay": "Replay",
+    "clear": "Clear",
+    "next_letter": "Next Letter",
+    "prev_letter": "Previous Letter",
+    "uppercase": "Uppercase",
+    "lowercase": "Lowercase",
+    "hint": "Follow the numbered stroke order"
+  },
+  "letters": {
+    "label": "Letter"
+  },
+  "lang": {
+    "en": "English",
+    "he": "עברית"
+  }
+}

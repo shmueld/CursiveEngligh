@@ -1,0 +1,213 @@
+.page {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 1.5rem 4rem;
+  max-width: 680px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.pageTitle {
+  font-size: 2.4rem;
+  color: var(--ink);
+  margin-bottom: 1.5rem;
+}
+
+.letterPicker {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.3rem;
+  margin-bottom: 1.25rem;
+  max-width: 580px;
+}
+
+.letterBtn {
+  font-family: var(--font-cursive);
+  font-size: 1.1rem;
+  font-weight: 600;
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius);
+  background: none;
+  border: 1px solid var(--cream-dark);
+  color: var(--sepia);
+  transition: all var(--transition);
+}
+
+.letterBtn:hover {
+  background: var(--cream-dark);
+  color: var(--ink);
+  border-color: var(--sepia-light);
+}
+
+.activeLetter {
+  background: var(--ink) !important;
+  color: var(--cream) !important;
+  border-color: var(--ink) !important;
+}
+
+.caseToggle {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.caseBtn {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  padding: 0.4em 1.1em;
+  border-radius: 20px;
+  background: none;
+  border: 1.5px solid var(--sepia-light);
+  color: var(--sepia);
+  transition: all var(--transition);
+}
+
+.caseActive {
+  background: var(--sepia) !important;
+  color: var(--cream) !important;
+  border-color: var(--sepia) !important;
+}
+
+.phaseTabs {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.phaseTab {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--sepia-light);
+  padding: 0.3em 0.9em;
+  border-radius: 20px;
+  border: 1px solid transparent;
+  transition: all var(--transition);
+}
+
+.phaseActive {
+  color: var(--ink);
+  border-color: var(--gold);
+  background: rgba(201,150,58,0.08);
+}
+
+.phaseNum {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--gold);
+  color: var(--ink);
+  font-size: 0.75rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.phaseArrow {
+  color: var(--sepia-light);
+  font-size: 1rem;
+}
+
+.canvasCard {
+  width: 100%;
+  max-width: 440px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.phaseHint {
+  font-size: 0.95rem;
+  color: var(--sepia);
+  font-style: italic;
+  margin-bottom: 1rem;
+  font-weight: 300;
+}
+
+/* SVG Animation display */
+.svgWrapper {
+  position: relative;
+  width: 280px;
+  height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ghostLetter {
+  font-family: var(--font-cursive);
+  font-size: 11rem;
+  font-weight: 700;
+  color: var(--sepia-light);
+  opacity: 0.18;
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  user-select: none;
+}
+
+.strokeSvg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* Tracing canvas */
+.traceWrapper {
+  position: relative;
+  width: 280px;
+  height: 280px;
+}
+
+.traceCanvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  cursor: crosshair;
+  border-radius: var(--radius);
+  touch-action: none;
+}
+
+.canvasActions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.navRow {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.currentLetter {
+  font-family: var(--font-cursive);
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: var(--ink);
+  min-width: 60px;
+  text-align: center;
+  line-height: 1;
+}
+
+@media (max-width: 480px) {
+  .svgWrapper, .traceWrapper { width: 240px; height: 240px; }
+  .ghostLetter { font-size: 9rem; }
+}

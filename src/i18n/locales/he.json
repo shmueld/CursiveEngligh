@@ -1,0 +1,76 @@
+{
+  "app": {
+    "title": "כתב מחובר באנגלית",
+    "subtitle": "למד לקרוא ולכתוב כתב מחובר"
+  },
+  "nav": {
+    "home": "בית",
+    "read": "קריאה",
+    "write": "כתיבה"
+  },
+  "home": {
+    "choose_mode": "בחר מצב למידה",
+    "read_title": "קריאת כתב מחובר",
+    "read_desc": "למד לזהות ולפענח אותיות, מילים ומשפטים בכתב מחובר",
+    "write_title": "כתיבת כתב מחובר",
+    "write_desc": "למד לצייר אותיות בכתב מחובר עם הדגמת תנועות עט"
+  },
+  "read": {
+    "title": "קריאת כתב מחובר",
+    "mode_flashcard": "כרטיסיות",
+    "mode_quiz": "חידון",
+    "mode_match": "התאמה",
+    "level_letters": "אותיות",
+    "level_words": "מילים",
+    "level_sentences": "משפטים",
+    "level_letters_desc": "אותיות בודדות א׳–ת׳",
+    "level_words_desc": "מילים נפוצות וקבוצות לפי נושא",
+    "level_sentences_desc": "ביטויים שלמים ומשפטי פנגרם",
+    "flashcard_tap": "לחץ לגילוי",
+    "flashcard_answer_letter": "האות היא",
+    "flashcard_answer_word": "המילה היא",
+    "flashcard_answer_sentence": "המשפט הוא",
+    "next": "הבא",
+    "prev": "הקודם",
+    "quiz_question_letter": "איזו אות זו?",
+    "quiz_question_word": "איזו מילה זו?",
+    "quiz_question_sentence": "מה כתוב במשפט זה?",
+    "quiz_correct": "נכון!",
+    "quiz_wrong": "לא בדיוק — זהו",
+    "match_instruction_letters": "התאם אותיות בכתב מחובר לאותיות מודפסות",
+    "match_instruction_words": "התאם מילים בכתב מחובר למילים מודפסות",
+    "match_success": "כל ההתאמות הושלמו!",
+    "score": "ניקוד",
+    "restart": "התחל מחדש",
+    "category_common": "נפוצות",
+    "category_animals": "בעלי חיים",
+    "category_colors": "צבעים",
+    "category_numbers": "מספרים",
+    "category_nature": "טבע",
+    "category_family": "משפחה",
+    "category_food": "אוכל",
+    "category_pangrams": "פנגרמות",
+    "category_phrases": "ביטויים"
+  },
+  "write": {
+    "title": "כתיבת כתב מחובר",
+    "watch": "צפה",
+    "trace": "עקוב",
+    "watch_desc": "צפה בהנפשת התנועות",
+    "trace_desc": "כעת עקוב אחר האות",
+    "replay": "חזור",
+    "clear": "נקה",
+    "next_letter": "האות הבאה",
+    "prev_letter": "האות הקודמת",
+    "uppercase": "אות גדולה",
+    "lowercase": "אות קטנה",
+    "hint": "עקוב אחר סדר התנועות הממוספר"
+  },
+  "letters": {
+    "label": "אות"
+  },
+  "lang": {
+    "en": "English",
+    "he": "עברית"
+  }
+}
