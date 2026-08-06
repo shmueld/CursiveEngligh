@@ -31,4 +31,4 @@ npm run deploy     # Build + push to gh-pages branch (requires git remote)
 
 **Styling**: Global design tokens in `src/index.css` (CSS variables: `--cream`, `--ink`, `--sepia`, `--gold`, etc.). Utility classes `.paper-card`, `.btn-ink`, `.btn-ghost`, `.btn-gold` are global. Per-component styles use CSS Modules (`.module.css` files alongside each component/page).
 
-**GitHub Pages**: `vite.config.js` sets `base: '/CursiveEngligh/'`. If the repo name changes or a custom domain is used, update `base` to `'/'`.
+**GitHub Pages**: `vite.config.js` sets `base: '/cursiveenglish/'`. If the repo name changes or a custom domain is used, update `base` to `'/'`.

@@ -2,7 +2,7 @@
 
 An interactive web app for learning cursive English handwriting — covering all 26 letters (upper and lower case) with animated stroke guides and tracing practice.
 
-Live: [shmulik.github.io/CursiveEngligh](https://shmulik.github.io/CursiveEngligh/)
+Live: [shmulik.github.io/cursiveenglish](https://shmulik.github.io/cursiveenglish/)
 
 ## Features
 
